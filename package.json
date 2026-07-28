@@ -1,0 +1,18 @@
+{
+  "name": "ai-requirements-studio",
+  "version": "1.0.0",
+  "description": "AI-powered tool to rewrite and merge software User Stories using the B.L.A.S.T. framework",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "ai",
+    "user-story",
+    "requirements",
+    "blast",
+    "business-analyst"
+  ],
+  "author": "",
+  "license": "MIT"
+}
